@@ -334,7 +334,6 @@ NAS SMB (/Volumes/docker)
 - **Self-hosted** — no LEMdev cloud; data stays on your machines
 - **Secrets** in `~/.config/` — excluded from Git
 - **DMR** — expose :12434 on trusted LAN only
-- **Not affiliated** with Docker, Cursor, Anthropic, or OpenAI
 
 ---
 

@@ -81,4 +81,4 @@ Website: [lemdev.com](https://lemdev.com)
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Independent project; not affiliated with Docker, Cursor, Anthropic, or OpenAI.
+MIT — see [LICENSE](LICENSE).

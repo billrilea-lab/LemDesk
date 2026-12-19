@@ -202,4 +202,4 @@ Checks: DMR · knowledge corpus · RAG · handoff · MCP · agent sync inbox
 - [Live demo walkthrough](https://lemdev.com/demo.html)
 - [lemdesk/README.md](README.md) — component reference
 
-MIT · Independent project · Not affiliated with Docker, Cursor, Anthropic, or OpenAI.
+MIT.
