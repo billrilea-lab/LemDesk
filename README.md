@@ -1,3 +1,5 @@
+Watch the 3-minute film: LemDev Desk — Click the App. See Where You Left Off. https://www.youtube.com/watch?v=4uHAQRIE3JU
+
 # LEMdesk
 
 **LEMdesk — same desk on any room.** Free LAN kit for local models, agent sync, knowledge search, and session handoff. By [LEMdev](https://lemdev.com).
